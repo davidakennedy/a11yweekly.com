@@ -12,52 +12,46 @@ The newsletter goes out Monday mornings at 8 a.m. ET, but can get delayed by a d
 
 Currently, it has 11,370 subscribers. No tracking exist in the newsletter. [Read more about the reasons behind removing tracking](https://davidakennedy.com/blog/accessibility-weekly-and-tracking/).
 
+**Rates last updated**: December 6, 2026; Good until December 31, 2027.
+
 ## Types of Ads
 
 There are two types of ads.
 
-### Top Ad
+### Top Sponsor
 
 What you get:
 
 - Text ad below the lead article.
 - A headline and up to 100 words.
 - Up to two text links.
-- There is one top ad per issue.
+- There is one top sponsor per issue.
 
 Price:
 
-- per issue: $75
-- for one month: $200
-- for four months: $600
-- for six months: $900
-- for the whole year: $1700
+- per issue: $100
+- 12 issues: $900
+- for the whole year: $2300
 
-### Classified Ad
+### Supporting Sponsor
 
 What you get:
 
 - Text ad after the “New to A11y” section.
 - A sentence and text link up to 25 words.
-- There are potentially three classified ads per issue.
+- There is one supporting sponsor per issue.
 
 Price:
 
-- per issue: $25
-- for one month: $75
-- for four months: $300
-- for six months: $500
-- for the whole year: $1000
+- per issue: $75
+- 12 issues: $675
+- for the whole year: $1,725
 
 ## Reserved spots
 
-**Top Ad**: Booked through mid-October, 2027.
+**Top Sponsor**: Booked through October 25, 2027. You can book slots until the end of 2027.
 
-**Classified Ad**:
-
-- Slot 1: Booked through December 14, 2026
-- Slot 2: Booked through January 11, 2027
-- Slot 3: Booked through December 28, 2026
+**Supporting Sponsor**: Booked through January 11, 2027. You can book slots until the end of 2027.
 
 ## Past sponsors
 
@@ -67,6 +61,9 @@ A few past sponsors:
 - [Automattic](https://automattic.com)
 - [Deque](https://www.deque.com)
 - [Equalize Digital](https://equalizedigital.com)
+- [AAArdvark](https://aaardvarkaccessibility.com)
+- [Accessible Web](https://accessibleweb.com)
+- [Siteimprove](https://www.siteimprove.com)
 
 <p class="callout">
   To book a sponsorship slot, email <a href="mailto:hello@a11yweekly.com">hello@a11yweekly.com</a>.
